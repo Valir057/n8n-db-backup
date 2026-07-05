@@ -4,7 +4,7 @@ SET session_replication_role = replica;
 -- PostgreSQL database dump
 --
 
--- \restrict 5SU6fP62kmtlifsDcoQlkCmdUod58ghzyvvydyC1IAsadIvetmhDGjJcO5v8RUx
+-- \restrict iasJpq7IrXdXeaX7Qb7qMH3cEQADoOKflscoF56TtFT6eWBVqnUgNc6akyVhPsq
 
 -- Dumped from database version 17.6
 -- Dumped by pg_dump version 17.6
@@ -225,7 +225,7 @@ secretsProviderConnection:user	Secrets Provider Connection User	Read-only access
 --
 
 COPY "public"."user" ("id", "email", "firstName", "lastName", "password", "personalizationAnswers", "createdAt", "updatedAt", "settings", "disabled", "mfaEnabled", "mfaSecret", "mfaRecoveryCodes", "lastActiveAt", "roleSlug") FROM stdin;
-2cc0625e-a1ad-4768-918c-750c9e2de5f4	jamessairusalegarbes057@gmail.com	James Sairus	Alegarbes	$2a$10$caJRtaAnoHtfEjuhq/JfsuCKpF.f6j7zEVNbZm48rV2UgOXJ/l1fy	{"version":"v4","personalization_survey_submitted_at":"2026-06-07T03:39:12.655Z","personalization_survey_n8n_version":"1.83.2","companySize":"<20","companyType":"saas","role":"customer-support","reportedSource":"friend"}	2026-06-07 03:35:21.576+00	2026-06-08 22:28:26.492+00	{"userActivated": false}	f	f	\N	\N	2026-06-08	global:owner
+2cc0625e-a1ad-4768-918c-750c9e2de5f4	jamessairusalegarbes057@gmail.com	James Sairus	Alegarbes	$2a$10$caJRtaAnoHtfEjuhq/JfsuCKpF.f6j7zEVNbZm48rV2UgOXJ/l1fy	{"version":"v4","personalization_survey_submitted_at":"2026-06-07T03:39:12.655Z","personalization_survey_n8n_version":"1.83.2","companySize":"<20","companyType":"saas","role":"customer-support","reportedSource":"friend"}	2026-06-07 03:35:21.576+00	2026-07-04 05:57:05.587+00	{"userActivated": false}	f	f	\N	\N	2026-07-04	global:owner
 \.
 
 
@@ -2250,6 +2250,6 @@ SELECT pg_catalog.setval('"public"."workflow_statistics_id_seq"', 2, true);
 -- PostgreSQL database dump complete
 --
 
--- \unrestrict 5SU6fP62kmtlifsDcoQlkCmdUod58ghzyvvydyC1IAsadIvetmhDGjJcO5v8RUx
+-- \unrestrict iasJpq7IrXdXeaX7Qb7qMH3cEQADoOKflscoF56TtFT6eWBVqnUgNc6akyVhPsq
 
 RESET ALL;
