@@ -4,10 +4,10 @@ SET session_replication_role = replica;
 -- PostgreSQL database dump
 --
 
--- \restrict 2FfUxjr5yQ8RVDn3rO18E6yXVaUMgWveKlhfZIauKpcV49CNhLrkrbGkuepizUc
+-- \restrict wcNx4MiCgdOv761GUiynythKg2PprujnMQtsTvOO8dIGKbUx6aAlNOVw4IostgE
 
 -- Dumped from database version 17.6
--- Dumped by pg_dump version 17.6
+-- Dumped by pg_dump version 17.11
 
 SET statement_timeout = 0;
 SET lock_timeout = 0;
@@ -2298,6 +2298,6 @@ SELECT pg_catalog.setval('"public"."workflow_statistics_id_seq"', 29, true);
 -- PostgreSQL database dump complete
 --
 
--- \unrestrict 2FfUxjr5yQ8RVDn3rO18E6yXVaUMgWveKlhfZIauKpcV49CNhLrkrbGkuepizUc
+-- \unrestrict wcNx4MiCgdOv761GUiynythKg2PprujnMQtsTvOO8dIGKbUx6aAlNOVw4IostgE
 
 RESET ALL;
